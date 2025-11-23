@@ -1,0 +1,12 @@
+*.dat
+*.xlsx
+*__pycache__*
+*.pyc
+*.egg
+fixthejet.egg-info
+/dist
+/build
+/archive
+*.log
+*.logxx
+*.csv
